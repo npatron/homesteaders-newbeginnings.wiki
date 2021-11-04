@@ -1,10 +1,8 @@
 Welcome to the homesteaders-newbeginnings wiki!
 
-Status:
-- I have 5 player handling done 
-  - Auction 4 done
-- I have all the new buildings working.
-- I have the events categorized by when they affect gameplay, and have much of the logic of them complete, 
-but many require testing & tweaking/bugfixing.
+This is my project to add the "New Beginnings" expansion to the "Homesteaders" Board Game arena implementation.
 
-Link to my board tracking tasks: https://trello.com/b/IK5uleBx/homesteaders-expansion
+[bgg link](https://boardgamegeek.com/boardgame/251595/homesteaders-new-beginnings)
+Board Game Arena [Homesteaders](https://boardgamearena.com/gamepanel?game=homesteaders)
+
+[Status](https://github.com/npatron/homesteaders-newbeginnings/wiki/Status-of-the-expansion)
